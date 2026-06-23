@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emplofy QA Pass"
+  short_description: "Create focused product QA checks"
+  default_prompt: "Use $emplofy-qa-pass to create a focused QA checklist for this change."

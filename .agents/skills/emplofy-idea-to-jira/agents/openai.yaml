@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emplofy Idea to Jira"
+  short_description: "Turn raw ideas into Jira-ready work"
+  default_prompt: "Use $emplofy-idea-to-jira to turn this raw idea into clear Jira-ready work."

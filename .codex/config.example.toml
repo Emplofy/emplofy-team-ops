@@ -1,0 +1,16 @@
+model = "gpt-5.5"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "cached"
+
+[features]
+hooks = true
+multi_agent = true
+shell_snapshot = true
+
+# Recommended connectors/MCP servers to configure per teammate:
+# - GitHub for PRs, issues, and CI context
+# - Jira/Atlassian for tickets and project status
+# - Slack for team summaries and reply drafting
+# - Google Calendar/Gmail for daily action summaries
+# - Figma for product/design context

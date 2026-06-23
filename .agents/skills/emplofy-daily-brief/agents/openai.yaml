@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emplofy Daily Brief"
+  short_description: "Prepare calm daily team priorities"
+  default_prompt: "Use $emplofy-daily-brief to prepare today's action-focused team summary."
