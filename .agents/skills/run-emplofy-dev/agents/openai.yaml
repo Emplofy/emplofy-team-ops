@@ -1,0 +1,6 @@
+interface:
+  display_name: "Run Emplofy Dev"
+  short_description: "Shared Emplofy dev stack runner"
+  default_prompt: "Use $run-emplofy-dev to start an Emplofy local development stack."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Emplofy Frontend"
+  short_description: "Start the Emplofy frontend stack"
+  default_prompt: "Use $run-emplofy-frontend-dev to start the Emplofy frontend locally."

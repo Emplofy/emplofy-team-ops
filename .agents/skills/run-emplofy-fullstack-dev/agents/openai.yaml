@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Emplofy Fullstack"
+  short_description: "Start the full Emplofy dev stack"
+  default_prompt: "Use $run-emplofy-fullstack-dev to start the full Emplofy local development stack."

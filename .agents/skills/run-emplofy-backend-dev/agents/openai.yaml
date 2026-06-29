@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Emplofy Backend"
+  short_description: "Start the Emplofy backend stack"
+  default_prompt: "Use $run-emplofy-backend-dev to start the Emplofy backend locally."
